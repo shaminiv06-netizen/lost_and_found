@@ -1,0 +1,4 @@
+project_id = "lost-and-found-detective"
+
+[functions.analyze-match]
+verify_jwt = false
